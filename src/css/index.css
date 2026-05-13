@@ -1,0 +1,63 @@
+@import "./reset.css";
+
+body {
+  background-color: rgb(8, 8, 8);
+  color: #fff;
+}
+
+.container {
+  max-width: min(100% - 30px, 1080px);
+  margin-inline: auto;
+}
+
+h2 {
+  padding-block: 5rem 1rem;
+  font-size: 3rem;
+}
+
+.counter {
+  display: flex;
+  gap: 1rem;
+}
+
+input {
+  color: #fff;
+  font-size: 2rem;
+}
+
+input[type="button"] {
+  padding: 1rem;
+  width: 8rem;
+  border-radius: 5px;
+  font-weight: 600;
+
+  &:disabled {
+    background-color: #656565;
+    cursor: not-allowed;
+  }
+}
+
+input[value="Plus"] {
+  background-color: #098e57;
+}
+
+input[value="Minus"] {
+  background-color: #9400d8;
+}
+
+input[value="Reset"] {
+  background-color: #8e1f09;
+}
+
+input[type="text"] {
+  background-color: transparent;
+  text-align: center;
+  border: 1px solid #fff;
+  border-radius: 5px;
+}
+
+input[type="text"].greeting-input {
+  text-align: left;
+  padding: 1rem;
+  width: 50rem;
+}
